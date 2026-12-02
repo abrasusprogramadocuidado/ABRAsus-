@@ -315,6 +315,21 @@
         "publishedAt": "2026-12-01T22:50:21.507Z"
       },
       "completedAt": "2026-12-01T22:50:21.508Z"
+    },
+    "tosse-causas-comuns-e-sinais-de-alerta": {
+      "title": "Tosse: causas comuns e sinais de alerta",
+      "scheduledAt": "2026-12-02T10:00:00-03:00",
+      "facebook": {
+        "id": "1348151428388603_122120352579515666",
+        "existing": false,
+        "publishedAt": "2026-12-02T21:43:19.911Z"
+      },
+      "instagram": {
+        "id": "17915839674593154",
+        "existing": false,
+        "publishedAt": "2026-12-02T21:43:32.228Z"
+      },
+      "completedAt": "2026-12-02T21:43:32.228Z"
     }
   }
 }

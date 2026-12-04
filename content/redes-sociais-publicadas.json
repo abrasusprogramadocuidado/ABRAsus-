@@ -330,6 +330,21 @@
         "publishedAt": "2026-12-02T21:43:32.228Z"
       },
       "completedAt": "2026-12-02T21:43:32.228Z"
+    },
+    "evali-lesao-pulmonar-associada-ao-uso-de-vape": {
+      "title": "EVALI: lesão pulmonar associada ao uso de vape",
+      "scheduledAt": "2026-12-04T10:00:00-03:00",
+      "facebook": {
+        "id": "1348151428388603_122121061587515666",
+        "existing": false,
+        "publishedAt": "2026-12-04T20:59:14.707Z"
+      },
+      "instagram": {
+        "id": "18105999794385264",
+        "existing": false,
+        "publishedAt": "2026-12-04T20:59:27.263Z"
+      },
+      "completedAt": "2026-12-04T20:59:27.263Z"
     }
   }
 }

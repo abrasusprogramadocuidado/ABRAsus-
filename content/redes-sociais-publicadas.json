@@ -345,6 +345,36 @@
         "publishedAt": "2026-12-04T20:59:27.263Z"
       },
       "completedAt": "2026-12-04T20:59:27.263Z"
+    },
+    "broncoscopia-preparo-exame-e-cuidados": {
+      "title": "Broncoscopia: preparo, exame e cuidados",
+      "scheduledAt": "2026-12-09T10:00:00-03:00",
+      "facebook": {
+        "id": "1348151428388603_122123544363515666",
+        "existing": false,
+        "publishedAt": "2026-12-09T21:21:15.793Z"
+      },
+      "instagram": {
+        "id": "18130800046915517",
+        "existing": false,
+        "publishedAt": "2026-12-09T21:21:26.145Z"
+      },
+      "completedAt": "2026-12-09T21:21:26.147Z"
+    },
+    "dor-no-peito-tipos-e-sinais-de-alarme": {
+      "title": "Dor no peito: tipos e sinais de alarme",
+      "scheduledAt": "2026-12-09T11:00:00-03:00",
+      "facebook": {
+        "id": "1348151428388603_122123544519515666",
+        "existing": false,
+        "publishedAt": "2026-12-09T21:21:30.196Z"
+      },
+      "instagram": {
+        "id": "18129408769904884",
+        "existing": false,
+        "publishedAt": "2026-12-09T21:21:38.590Z"
+      },
+      "completedAt": "2026-12-09T21:21:38.591Z"
     }
   }
 }

@@ -390,6 +390,21 @@
         "publishedAt": "2026-12-11T23:44:27.671Z"
       },
       "completedAt": "2026-12-11T23:44:27.671Z"
+    },
+    "refluxo-gastroesofagico-sintomas-e-cuidados": {
+      "title": "Refluxo gastroesofágico: sintomas e cuidados",
+      "scheduledAt": "2026-12-13T11:00:00-03:00",
+      "facebook": {
+        "id": "1348151428388603_122125216653515666",
+        "existing": false,
+        "publishedAt": "2026-12-13T23:54:39.040Z"
+      },
+      "instagram": {
+        "id": "18138727708680159",
+        "existing": false,
+        "publishedAt": "2026-12-13T23:54:47.403Z"
+      },
+      "completedAt": "2026-12-13T23:54:47.404Z"
     }
   }
 }

@@ -405,6 +405,21 @@
         "publishedAt": "2026-12-13T23:54:47.403Z"
       },
       "completedAt": "2026-12-13T23:54:47.404Z"
+    },
+    "gastrite-o-que-e-e-como-cuidar": {
+      "title": "Gastrite: o que é e como cuidar",
+      "scheduledAt": "2026-12-15T11:00:00-03:00",
+      "facebook": {
+        "id": "1348151428388603_122125977513515666",
+        "existing": false,
+        "publishedAt": "2026-12-15T21:55:08.847Z"
+      },
+      "instagram": {
+        "id": "18132333607928553",
+        "existing": false,
+        "publishedAt": "2026-12-15T21:55:20.269Z"
+      },
+      "completedAt": "2026-12-15T21:55:20.270Z"
     }
   }
 }

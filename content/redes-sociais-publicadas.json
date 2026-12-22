@@ -465,6 +465,21 @@
         "publishedAt": "2026-12-20T18:07:30.531Z"
       },
       "completedAt": "2026-12-20T18:07:30.532Z"
+    },
+    "cancer-colorretal-rastreamento-e-sinais-de-alarme": {
+      "title": "Câncer colorretal: rastreamento e sinais de alarme",
+      "scheduledAt": "2026-12-22T11:00:00-03:00",
+      "facebook": {
+        "id": "1348151428388603_122129973645515666",
+        "existing": false,
+        "publishedAt": "2026-12-22T15:57:39.392Z"
+      },
+      "instagram": {
+        "id": "18084192752418762",
+        "existing": false,
+        "publishedAt": "2026-12-22T15:57:51.212Z"
+      },
+      "completedAt": "2026-12-22T15:57:51.212Z"
     }
   }
 }

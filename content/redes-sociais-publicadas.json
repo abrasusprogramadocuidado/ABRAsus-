@@ -495,6 +495,21 @@
         "publishedAt": "2026-12-23T19:08:37.601Z"
       },
       "completedAt": "2026-12-23T19:08:37.601Z"
+    },
+    "cancer-colorretal-exames-prevencao-e-investigacao": {
+      "title": "Câncer colorretal: exames, prevenção e investigação",
+      "scheduledAt": "2026-12-24T11:00:00-03:00",
+      "facebook": {
+        "id": "1348151428388603_122130543441515666",
+        "existing": false,
+        "publishedAt": "2026-12-24T17:20:48.519Z"
+      },
+      "instagram": {
+        "id": "17968143783255207",
+        "existing": false,
+        "publishedAt": "2026-12-24T17:21:05.313Z"
+      },
+      "completedAt": "2026-12-24T17:21:05.313Z"
     }
   }
 }

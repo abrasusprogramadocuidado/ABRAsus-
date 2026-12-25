@@ -510,6 +510,21 @@
         "publishedAt": "2026-12-24T17:21:05.313Z"
       },
       "completedAt": "2026-12-24T17:21:05.313Z"
+    },
+    "insuficiencia-cardiaca-sinais-cuidados-e-acompanhamento": {
+      "title": "Insuficiência cardíaca: sinais, cuidados e acompanhamento",
+      "scheduledAt": "2026-12-25T10:00:00-03:00",
+      "facebook": {
+        "id": "1348151428388603_122130712533515666",
+        "existing": false,
+        "publishedAt": "2026-12-25T15:49:23.899Z"
+      },
+      "instagram": {
+        "id": "18122979982814538",
+        "existing": false,
+        "publishedAt": "2026-12-25T15:49:38.299Z"
+      },
+      "completedAt": "2026-12-25T15:49:38.300Z"
     }
   }
 }

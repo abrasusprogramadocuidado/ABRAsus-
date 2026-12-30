@@ -540,6 +540,36 @@
         "publishedAt": "2026-12-27T17:00:22.700Z"
       },
       "completedAt": "2026-12-27T17:00:22.701Z"
+    },
+    "antiacidos-x-ibp-entenda-a-diferenca": {
+      "title": "Antiácidos x IBP: entenda a diferença",
+      "scheduledAt": "2026-12-30T10:00:00-03:00",
+      "facebook": {
+        "id": "1348151428388603_122132795631515666",
+        "existing": false,
+        "publishedAt": "2026-12-30T23:30:55.297Z"
+      },
+      "instagram": {
+        "id": "18034519643920876",
+        "existing": false,
+        "publishedAt": "2026-12-30T23:31:13.137Z"
+      },
+      "completedAt": "2026-12-30T23:31:13.138Z"
+    },
+    "apendicite-sinais-e-atendimento-rapido": {
+      "title": "Apendicite: sinais e atendimento rápido",
+      "scheduledAt": "2026-12-30T11:00:00-03:00",
+      "facebook": {
+        "id": "1348151428388603_122132795913515666",
+        "existing": false,
+        "publishedAt": "2026-12-30T23:31:18.122Z"
+      },
+      "instagram": {
+        "id": "18126727612948609",
+        "existing": false,
+        "publishedAt": "2026-12-30T23:31:32.772Z"
+      },
+      "completedAt": "2026-12-30T23:31:32.773Z"
     }
   }
 }
